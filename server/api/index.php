@@ -13,6 +13,7 @@ require __DIR__ . '/lib/core.php';
 require __DIR__ . '/lib/security.php';
 require __DIR__ . '/lib/handlers.php';
 require __DIR__ . '/lib/license.php';
+require __DIR__ . '/lib/mail.php';
 
 set_error_handler(static function (int $no, string $msg, string $file, int $line): bool {
     if (!(error_reporting() & $no)) {

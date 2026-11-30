@@ -192,23 +192,3 @@ function h_license_finish(): array
     return [200, ['license_key' => $key, 'email' => $email, 'max_activations' => LICENSE_MAX_ACTIVATIONS]];
 }
 
-// ---------------------------------------------------------------- mail
-
-function mail_license_code(string $to, string $code): void
-{
-    queue_mail($to, 'Your CloudUp code',
-        "Your CloudUp code is $code\n\n"
-        . "Enter it on the CloudUp page or in the app to get your free license. It expires in 30 minutes.\n\n"
-        . "If you didn't ask for this, ignore this email.\n");
-}
-
-function mail_license_key(string $to, string $key): void
-{
-    queue_mail($to, 'Your CloudUp license',
-        "Thanks for using CloudUp. Your free license key:\n\n"
-        . "    $key\n\n"
-        . "It works on up to " . LICENSE_MAX_ACTIVATIONS . " Macs. CloudUp asks for it the first time it opens:\n"
-        . "paste the key, or enter this email address and the code we send you.\n\n"
-        . "Download CloudUp: " . CLOUDUP_PAGE . "\n\n"
-        . "Keep this email. If you lose the key, verify your email again on the CloudUp page and we'll send the same key.\n");
-}
