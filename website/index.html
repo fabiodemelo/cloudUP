@@ -143,6 +143,10 @@ footer { padding:40px 0 60px; text-align:center; color:var(--muted); font-size:.
 [hidden] { display:none !important; }
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "CloudUp", "url": "https://www.demelos.com/tools/cloudup/", "description": "CloudUp puts S3, Backblaze B2, WebDAV, SFTP, FTP, Google Drive, OneDrive, Box, Dropbox and more right in Finder's sidebar \u2014 open, edit and save files in place. Free for macOS (Apple Silicon).", "applicationCategory": "UtilitiesApplication", "operatingSystem": "macOS 13 Ventura or newer (Apple Silicon, arm64)", "softwareVersion": "1.3.0", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "demelos LLC", "url": "https://www.demelos.com"}, "image": "https://www.demelos.com/tools/cloudup/shots/03-browser.jpg"}</script>
+<!-- globalux + consent: start -->
+<script type="text/plain" data-lc-category="analytics" data-cfasync="false" src="https://www.globalux.ai/admin/sdk/v1/globalux.min.js" data-globalux-key="glx_pk_demo_4b42aec0b3e1bc73"></script>
+<link rel="stylesheet" href="https://www.demelos.com/wp-content/mu-plugins/dm-compliance/assets/consent.css?v=1798276058">
+<!-- globalux + consent: end -->
 </head>
 <body>
 <div class="dm-site" id="dm-site">
@@ -187,11 +191,12 @@ footer { padding:40px 0 60px; text-align:center; color:var(--muted); font-size:.
           <a href="https://www.demelos.com/portfolio/">Portfolio</a>
         </div>
       </div>
+      <a href="https://www.demelos.com/support/">Support</a>
       <a href="https://www.demelos.com/contact-us/">Contact Us</a>
-      <a class="dm-cta dm-cta-m" href="https://cal.com/demelos/ai-audit">Book Free Audit</a>
+      <a class="dm-cta dm-cta-m" href="https://cal.demelos.com/dm/ai-audit">Book Free Audit</a>
     </nav>
     <button class="dm-burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="dm-site"><span></span><span></span><span></span></button>
-    <a class="dm-cta" href="https://cal.com/demelos/ai-audit">Book Free Audit</a>
+    <a class="dm-cta" href="https://cal.demelos.com/dm/ai-audit">Book Free Audit</a>
   </div>
 </div>
 
@@ -317,6 +322,17 @@ footer { padding:40px 0 60px; text-align:center; color:var(--muted); font-size:.
 
 <footer class="wrap">
   <p>CloudUp · Powered by <a href="https://www.demelos.com" style="color:var(--accent2)">demelos LLC</a></p>
+<p class="lc-footer">
+  <a href="/privacy-policy/">Privacy</a>
+  <a href="/cookies/">Cookies</a>
+  <a href="/terms/">Terms</a>
+  <a href="/accessibility/">Accessibility</a>
+  <a href="/ai-policy/">AI policy</a>
+  <a href="/privacy-request/">Privacy request</a>
+  <a href="#" data-lc="prefs" data-testid="cookie-settings">Cookie settings</a>
+  <a href="#" data-lc="optout" data-testid="do-not-sell" hidden>Do Not Sell or Share My Personal Information</a>
+  <span role="status" data-lc-status></span>
+</p>
 </footer>
 <script>
 // demelos header: menu button on narrow screens.
@@ -419,5 +435,48 @@ document.querySelectorAll('.shot img').forEach(function (img) {
   img.addEventListener('click', function () { window.open(img.src, '_blank'); });
 });
 </script>
+<!-- consent banner: start -->
+<section class="lc-banner" role="dialog" aria-modal="false" aria-labelledby="lc-b-title" data-testid="consent-banner" hidden>
+  <div class="lc-heading">
+    <span class="lc-symbol" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 3l8 3v6c0 5-4 8-8 10-4-2-8-5-8-10V6l8-3z"/><path d="m8.5 12 2.4 2.4 4.8-5"/></svg></span>
+    <h2 id="lc-b-title">Your privacy matters</h2>
+  </div>
+  <p>We use cookies to run this site and, with your choices, improve your experience.
+    Read our <a href="/cookies/">Cookie Policy</a> and <a href="/privacy-policy/">Privacy Policy</a>.</p>
+  <p class="lc-gpc" data-lc-gpc hidden>Global Privacy Control is active. Advertising is off and sale or sharing is disabled.</p>
+  <p class="lc-gpc" data-lc-config-error hidden>Privacy settings are temporarily unavailable. Optional cookies remain off.</p>
+  <div class="lc-actions">
+    <button class="lc-btn lc-btn--primary" data-lc="reject" data-testid="consent-reject">Reject all</button>
+    <button class="lc-btn" data-lc="prefs" data-testid="consent-prefs">Manage preferences</button>
+    <button class="lc-btn lc-btn--primary" data-lc="accept" data-testid="consent-accept">Accept all</button>
+  </div>
+</section>
+<div class="lc-modal" role="dialog" aria-modal="true" aria-labelledby="lc-m-title" data-testid="consent-modal" hidden>
+  <div class="lc-modal__panel" data-lc-panel>
+    <div class="lc-heading"><h2 id="lc-m-title">Privacy preferences</h2><button class="lc-close" data-lc="close" aria-label="Close preferences">×</button></div>
+    <p class="lc-sub">Choose which categories to allow. Necessary cookies are always on.</p>
+    <p class="lc-gpc" data-lc-gpc hidden>Global Privacy Control is active. Advertising is off.</p>
+    <div class="lc-cat"><div class="lc-cat__head"><strong>Strictly necessary</strong>
+      <label class="lc-switch"><input type="checkbox" checked disabled aria-label="Strictly necessary (always on)"><span></span></label></div>
+      <p class="lc-cat__desc">Required for the site to function. Cannot be switched off.</p></div>
+    <div class="lc-cat"><div class="lc-cat__head"><strong>Functional</strong>
+      <label class="lc-switch"><input type="checkbox" data-lc-cat="functional" aria-label="Functional"><span></span></label></div>
+      <p class="lc-cat__desc">Remember preferences like language and region.</p></div>
+    <div class="lc-cat"><div class="lc-cat__head"><strong>Analytics</strong>
+      <label class="lc-switch"><input type="checkbox" data-lc-cat="analytics" aria-label="Analytics"><span></span></label></div>
+      <p class="lc-cat__desc">Understand how visitors use the site.</p></div>
+    <div class="lc-cat"><div class="lc-cat__head"><strong>Advertising</strong>
+      <label class="lc-switch"><input type="checkbox" data-lc-cat="advertising" aria-label="Advertising"><span></span></label></div>
+      <p class="lc-cat__desc">Personalize ads and measure campaigns.</p></div>
+    <div class="lc-modal__foot">
+      <button class="lc-btn" data-lc="reject" data-testid="modal-reject">Reject all</button>
+      <button class="lc-btn lc-btn--primary" data-lc="save" data-testid="modal-save">Save preferences</button>
+    </div>
+  </div>
+</div>
+
+<script data-cfasync="false">window.LC_API="https://www.demelos.com/wp-json";window.LC_COOKIES={"functional":[],"analytics":["_ga","_gid","_gat","_clck","_clsk"],"advertising":["_gcl","_fbp"]};</script>
+<script data-cfasync="false" src="https://www.demelos.com/wp-content/mu-plugins/dm-compliance/assets/consent.js?v=1798276058"></script>
+<!-- consent banner: end -->
 </body>
 </html>
